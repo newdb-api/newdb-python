@@ -15,8 +15,8 @@ from .exceptions import (
 )
 from .models import BalanceResponse, MethodResult, TaskResponse
 
-DEFAULT_BASE_URL = "https://api.newdb.net/v2"
-TEST_BASE_URL = "https://api.newdb.net/test/v2"
+DEFAULT_BASE_URL = "https://api.newdb.ru/v2"
+TEST_BASE_URL = "https://api.newdb.ru/test/v2"
 DEFAULT_TEST_TOKEN = "test_token_newdb_sandbox"
 
 

@@ -25,7 +25,7 @@ class TestNewDBClient(unittest.TestCase):
     def test_client_test_mode(self):
         client = NewDBClient(test_mode=True)
         self.assertTrue(client.test_mode)
-        self.assertEqual(client.base_url, "https://api.newdb.net/test/v2")
+        self.assertEqual(client.base_url, "https://api.newdb.ru/test/v2")
         self.assertEqual(client.api_key, "test_token_newdb_sandbox")
 
     def test_client_property_methods(self):

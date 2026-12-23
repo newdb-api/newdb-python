@@ -1,6 +1,6 @@
 # NewDB Python SDK
 
-Официальная Python-библиотека для работы с [NewDB REST API](https://newdb.net) — проверкой физических лиц, юридических лиц, иностранных граждан, залогов, недвижимости и судебных дел по официальным реестрам РФ (ФНС, ФССП, МВД, Федресурс, КАД Арбитр, ЕГРЮЛ, ЕГРИП, Нотариат, ГАС Правосудие).
+Официальная Python-библиотека для работы с [NewDB REST API](https://newdb.ru) — проверкой физических лиц, юридических лиц, иностранных граждан, залогов, недвижимости и судебных дел по официальным реестрам РФ (ФНС, ФССП, МВД, Федресурс, КАД Арбитр, ЕГРЮЛ, ЕГРИП, Нотариат, ГАС Правосудие).
 
 [![PyPI version](https://img.shields.io/pypi/v/newdb.svg)](https://pypi.org/project/newdb/)
 [![Python versions](https://img.shields.io/pypi/pyversions/newdb.svg)](https://pypi.org/project/newdb/)
@@ -53,7 +53,7 @@ print(completed_task.results)
 ```python
 from newdb import NewDBClient
 
-# Активация тестового контура https://api.newdb.net/test/v2
+# Активация тестового контура https://api.newdb.ru/test/v2
 client = NewDBClient(test_mode=True)
 
 # Либо через переменную окружения:
@@ -141,6 +141,6 @@ foreign_html = client.generate_aggregated_report(request_ids, "complex_foreign",
 
 ## Документация и контакты
 
-* Официальная документация: [https://newdb.net/docs](https://newdb.net/docs)
+* Официальная документация: [https://newdb-api.github.io/newdb-ru-docs/](https://newdb-api.github.io/newdb-ru-docs/)
 * Получение токена: [access@newdb.net](mailto:access@newdb.net)
 * Лицензия: MIT

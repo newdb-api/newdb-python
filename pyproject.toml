@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "newdb"
-version = "1.0.0"
+version = "1.0.1"
 description = "Official Python SDK for NewDB REST API (Verification of Individuals, Legal Entities, Passports, FNS, FSSP, Bankruptcy, Pledge, Courts in Russia/CIS)"
 readme = "README.md"
 authors = [
@@ -38,6 +38,6 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://newdb.net"
-Documentation = "https://newdb.net/docs"
+Homepage = "https://newdb.ru"
+Documentation = "https://newdb-api.github.io/newdb-ru-docs/"
 Repository = "https://github.com/newdb-api/newdb-python"
